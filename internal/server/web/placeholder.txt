@@ -1,0 +1,1 @@
+Ownbase frontend build output. Run npm ci && npm run build inside web/ before building the Go binary.

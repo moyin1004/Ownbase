@@ -1,0 +1,10 @@
+/data/
+/ownbase
+/web/node_modules/
+/internal/server/web/*
+!/internal/server/web/placeholder.txt
+.notion-token
+.env
+.env.local
+*.test
+.DS_Store
